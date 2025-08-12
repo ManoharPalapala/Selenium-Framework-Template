@@ -1,0 +1,16 @@
+name: nightly scheduler at 1pm
+
+on: 
+  push:
+  schedule:
+    - cron: '10 0 * * *'
+
+jobs:
+  nightly_build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+
+      - name: Run Test
+        run: mvn test

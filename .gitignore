@@ -1,0 +1,10 @@
+/target/*
+/test-output/*
+/.idea/*
+/Selenium_Template.iml
+
+/src/main/java/resources/*
+/src/main/java/reports/*
+
+
+
